@@ -120,7 +120,7 @@ const linksData: FriendItem[] = [
     imgurl: '/assets/images/friends/woxile-rth3-xyz.jpg',
     desc: 'B 站用户 “我汐了_233” 的个人网站',
     siteurl: 'https://woxile.rth3.xyz/',
-    tags: ['技术', '失效'],
+    tags: ['技术'],
   },
   {
     id: -13,
