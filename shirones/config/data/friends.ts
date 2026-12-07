@@ -115,6 +115,14 @@ const linksData: FriendItem[] = [
     tags: ['技术'],
   },
   {
+    id: -12,
+    title: '我汐了_233 的小站',
+    imgurl: '/assets/images/friends/woxile-rth3-xyz.jpg',
+    desc: 'B 站用户 “我汐了_233” 的个人网站',
+    siteurl: 'https://woxile.rth3.xyz/',
+    tags: ['技术', '失效'],
+  },
+  {
     id: -13,
     title: 'KittySite',
     imgurl: '/assets/images/friends/blog-konpaku-cn.webp',
@@ -242,14 +250,6 @@ const unavailableLinksData: FriendItem[] = [
     imgurl: '/assets/images/friends/wuziqian211-icoc-vc.png',
     desc: '梦春酱的旧网站，已不再更新',
     siteurl: 'https://wuziqian211.icoc.vc/',
-    tags: ['技术', '失效'],
-  },
-  {
-    id: -1008,
-    title: '我汐了_233 的小站',
-    imgurl: '/assets/images/friends/woxile-rth3-xyz.jpg',
-    desc: 'B 站用户 “我汐了_233” 的个人网站',
-    siteurl: 'https://woxile.rth3.xyz/',
     tags: ['技术', '失效'],
   },
 ];
