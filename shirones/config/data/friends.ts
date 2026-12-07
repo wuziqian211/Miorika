@@ -178,6 +178,14 @@ const linksData: FriendItem[] = [
     siteurl: 'https://blog.goose.cc.cd/',
     tags: ['技术'],
   },
+  {
+    id: -21,
+    title: "Pigeon's Blog",
+    imgurl: '/assets/images/friends/pigeonblog-cn.png',
+    desc: '残梦为枷，余味成饴',
+    siteurl: 'https://pigeonblog.cn/',
+    tags: ['技术', '生活'],
+  },
 ];
 const unavailableLinksData: FriendItem[] = [
   {

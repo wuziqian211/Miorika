@@ -26,7 +26,7 @@ for await (const json of jsonList) {
   if (json.code !== 0 || !json.data?.length) {
     throw new TypeError(`获取用户信息失败，错误码：${json.code}，错误信息：${json.message}`);
   }
-  usersInfo.push(...Object.values(json.data));
+  usersInfo.push(...json.data);
 }
 
 usersInfo.sort((a, b) => a.mid - b.mid);

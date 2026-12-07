@@ -218,7 +218,7 @@ export interface UsersInfoItem {
     /** 电视大会员过期时间（秒级时间戳） */
     tv_due_date: number;
     /** 大会员角标信息 */
-    avatar_icon: { icon_type?: number; icon_resource: {} };
+    avatar_icon: { icon_type?: number; icon_resource: Record<string, never> };
     ott_info: { vip_type: number; pay_type: number; pay_channel_id: string; status: number; overdue_time: number };
     super_vip: { is_super_vip: boolean };
   };
