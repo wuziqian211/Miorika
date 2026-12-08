@@ -194,6 +194,14 @@ const linksData: FriendItem[] = [
     siteurl: 'https://pigeonblog.cn/',
     tags: ['技术', '生活'],
   },
+  {
+    id: -22,
+    title: 'LAUG的小屋',
+    imgurl: '/assets/images/friends/laug-homepage-vercel-app.svg',
+    desc: 'laug（千咲酱）的个人主页，记录动漫、科技数码、旅行摄影与最新作品',
+    siteurl: 'https://laug-homepage.vercel.app/',
+    tags: ['技术', '动漫'],
+  },
 ];
 const unavailableLinksData: FriendItem[] = [
   {
